@@ -1,0 +1,3 @@
+To find out more about certifications for SQL Server you can read my post that covers '[recommended SQL Server certifications and badges](https://www.kevinrchant.com/2023/01/12/recommended-sql-server-certifications-and-badges/)'.
+
+You can find out more about certifications for GitHub Actions in my post about '[recommended Microsoft certifications for DevOps enthusiasts](https://www.kevinrchant.com/2023/01/16/recommended-microsoft-certifications-for-devops-enthusiasts/)'.
