@@ -2,7 +2,7 @@ Welcome all!
 
 This is the wiki dedicated to the repository that you can use as a template to perform CI/CD deployments for SQL Server 2022 databases using GitHub Actions. Based on a blog post I wrote called [CI/CD for SQL Server 2022 using GitHub Actions](https://www.kevinrchant.com/2023/03/07/ci-cd-for-sql-server-2022-using-github-actions/).
 
-To clarify, this repository uses a state-based deployment method for SQL Server 2022. It contains an SDK-style database project. 
+To clarify, this repository uses a state-based deployment method for SQL Server 2022. It contains an SDK-style database project. Which is now the default if you are working with Azure Data Studio. 
 
 My intention is to build on this over time with any important information or significant links.
 
